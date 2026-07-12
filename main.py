@@ -10,12 +10,13 @@ from moviepy.editor import VideoFileClip, TextClip, CompositeVideoClip
 # pip install moviepy
 # python3 -m pip install python-telegram-bot
 # https://imagemagick.org/script/download.php#windows
-# https://api.telegram.org/bot6458594445:AAEbjUrS8fM0KlOwxfAMAfbLYFNJeRWI7_U/getUpdates
+# https://api.telegram.org/bot<SEU_TOKEN>/getUpdates
 
 ###
 
 channel_link = "t.me/" # grupo do telegram
-token_bot = "" #token do bot
+# Nunca deixe o token no codigo. Defina a variavel de ambiente TELEGRAM_BOT_TOKEN.
+token_bot = os.getenv("TELEGRAM_BOT_TOKEN", "")
 bot = telegram.Bot(token = token_bot)
 
 ###
